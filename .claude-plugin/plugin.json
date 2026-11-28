@@ -1,0 +1,13 @@
+{
+  "name": "research-companion",
+  "version": "0.1.0",
+  "description": "Research partner: explore ideas through back-and-forth, write up experiments in plain readable form, and track ideas, experiments and fixed terms in a research log.",
+  "author": {
+    "name": "Pratik Ingle",
+    "url": "https://github.com/pratik-ingle"
+  },
+  "homepage": "https://github.com/pratik-ingle/research-companion",
+  "repository": "https://github.com/pratik-ingle/research-companion",
+  "license": "MIT",
+  "keywords": ["research", "experiments", "lab-notebook", "glossary", "phd", "skill"]
+}

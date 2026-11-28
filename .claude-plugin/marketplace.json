@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "research-companion",
+  "description": "Research partner skill: explore ideas, write up experiments clearly, and track ideas, experiments and fixed terms.",
+  "owner": {
+    "name": "Pratik Ingle"
+  },
+  "plugins": [
+    {
+      "name": "research-companion",
+      "description": "Explore research ideas, write up experiments in plain readable form, and keep a research log with a fixed glossary.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
